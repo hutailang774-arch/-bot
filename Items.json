@@ -1,0 +1,656 @@
+[
+  {
+    "id": "catfood_fixed",
+    "category": 0,
+    "name": "猫缶 58000",
+    "price": 25,
+    "operation": "catfood",
+    "value": 58000
+  },
+  {
+    "id": "xp_fixed",
+    "category": 0,
+    "name": "XP 99999999",
+    "price": 25,
+    "operation": "xp",
+    "value": 99999999
+  },
+  {
+    "id": "np_fixed",
+    "category": 0,
+    "name": "NP 9999",
+    "price": 25,
+    "operation": "np",
+    "value": 9999
+  },
+  {
+    "id": "normal_tickets_fixed",
+    "category": 0,
+    "name": "にゃんこチケット 999",
+    "price": 40,
+    "operation": "normal_tickets",
+    "value": 999
+  },
+  {
+    "id": "rare_tickets_fixed",
+    "category": 0,
+    "name": "レアチケット 999",
+    "price": 40,
+    "operation": "rare_tickets",
+    "value": 999
+  },
+  {
+    "id": "platinum_tickets_fixed",
+    "category": 0,
+    "name": "プラチナチケット 20",
+    "price": 40,
+    "operation": "platinum_tickets",
+    "value": 20
+  },
+  {
+    "id": "legend_tickets_fixed",
+    "category": 0,
+    "name": "レジェンドチケット 10",
+    "price": 40,
+    "operation": "legend_tickets",
+    "value": 10
+  },
+  {
+    "id": "leadership_fixed",
+    "category": 0,
+    "name": "リーダーシップ 999",
+    "price": 40,
+    "operation": "leadership",
+    "value": 999
+  },
+  {
+    "id": "battle_fixed",
+    "category": 0,
+    "name": "バトルアイテム全種 9999",
+    "price": 40,
+    "operation": "battle",
+    "value": 9999
+  },
+  {
+    "id": "catseyes_fixed",
+    "category": 0,
+    "name": "キャッツアイ全種 999",
+    "price": 40,
+    "operation": "catseyes",
+    "value": 999
+  },
+  {
+    "id": "catamins_fixed",
+    "category": 0,
+    "name": "ネコビタン全種 999",
+    "price": 40,
+    "operation": "catamins",
+    "value": 999
+  },
+  {
+    "id": "materials_fixed",
+    "category": 0,
+    "name": "城素材全種 999",
+    "price": 40,
+    "operation": "materials",
+    "value": 999
+  },
+  {
+    "id": "fruit_fixed",
+    "category": 0,
+    "name": "マタタビ全種 950",
+    "price": 40,
+    "operation": "fruit",
+    "value": 950
+  },
+  {
+    "id": "stones_fixed",
+    "category": 0,
+    "name": "獣石全種 950",
+    "price": 40,
+    "operation": "stones",
+    "value": 950
+  },
+  {
+    "id": "orbs_fixed",
+    "category": 0,
+    "name": "本能玉全種 99",
+    "price": 130,
+    "operation": "orbs",
+    "value": 99
+  },
+  {
+    "id": "lucky_tickets_fixed",
+    "category": 0,
+    "name": "福引チケット全種 999",
+    "price": 50,
+    "operation": "lucky_tickets",
+    "value": 999
+  },
+  {
+    "id": "story_fixed",
+    "category": 0,
+    "name": "メインステージ全クリア",
+    "price": 90,
+    "operation": "story",
+    "value": 1
+  },
+  {
+    "id": "treasure_fixed",
+    "category": 0,
+    "name": "全お宝 金",
+    "price": 40,
+    "operation": "treasure",
+    "value": 3
+  },
+  {
+    "id": "outbreaks_fixed",
+    "category": 0,
+    "name": "メインゾンビステージ全クリア",
+    "price": 110,
+    "operation": "outbreaks",
+    "value": 1
+  },
+  {
+    "id": "aku_fixed",
+    "category": 0,
+    "name": "魔界編全クリア",
+    "price": 140,
+    "operation": "aku",
+    "value": 1
+  },
+  {
+    "id": "legends_fixed",
+    "category": 0,
+    "name": "レジェンド全クリア",
+    "price": 140,
+    "operation": "legends",
+    "value": 1
+  },
+  {
+    "id": "uncanny_fixed",
+    "category": 0,
+    "name": "真レジェンド全クリア",
+    "price": 190,
+    "operation": "uncanny",
+    "value": 1
+  },
+  {
+    "id": "zero_legends_fixed",
+    "category": 0,
+    "name": "零レジェンド全クリア",
+    "price": 90,
+    "operation": "zero_legends",
+    "value": 1
+  },
+  {
+    "id": "events_fixed",
+    "category": 0,
+    "name": "イベントステージ全クリア",
+    "price": 190,
+    "operation": "events",
+    "value": 1
+  },
+  {
+    "id": "tower_fixed",
+    "category": 0,
+    "name": "にゃんこ塔全クリア 全12塔",
+    "price": 120,
+    "operation": "tower",
+    "value": 1
+  },
+  {
+    "id": "endless_all_fixed",
+    "category": 1,
+    "name": "使い放題アイテム3種まとめて 180分",
+    "price": 30,
+    "operation": "endless_all",
+    "value": 180
+  },
+  {
+    "id": "endless_bon_fixed",
+    "category": 1,
+    "name": "ネコボン使い放題 180分",
+    "price": 30,
+    "operation": "endless_bon",
+    "value": 180
+  },
+  {
+    "id": "endless_cpu_fixed",
+    "category": 1,
+    "name": "ニャンピュータ使い放題 180分",
+    "price": 30,
+    "operation": "endless_cpu",
+    "value": 180
+  },
+  {
+    "id": "endless_sniper_fixed",
+    "category": 1,
+    "name": "スニャイパー使い放題 180分",
+    "price": 30,
+    "operation": "endless_sniper",
+    "value": 180
+  },
+  {
+    "id": "platinum_shards_fixed",
+    "category": 1,
+    "name": "プラチナのかけら 99",
+    "price": 40,
+    "operation": "platinum_shards",
+    "value": 99
+  },
+  {
+    "id": "hundred_million_ticket_fixed",
+    "category": 1,
+    "name": "1億DL記念チケット 10",
+    "price": 40,
+    "operation": "hundred_million_ticket",
+    "value": 10
+  },
+  {
+    "id": "treasure_chests_fixed",
+    "category": 1,
+    "name": "ふしぎな宝箱全種 999",
+    "price": 40,
+    "operation": "treasure_chests",
+    "value": 999
+  },
+  {
+    "id": "rank_unclaimed_fixed",
+    "category": 1,
+    "name": "ユーザーランク報酬 全て未受取化",
+    "price": 15,
+    "operation": "rank_unclaimed",
+    "value": 1
+  },
+  {
+    "id": "gamatoto_fixed",
+    "category": 1,
+    "name": "ガマトトLv.Max",
+    "price": 80,
+    "operation": "gamatoto",
+    "value": 1
+  },
+  {
+    "id": "helpers_fixed",
+    "category": 1,
+    "name": "ガマトト助手全レジェンド化",
+    "price": 90,
+    "operation": "helpers",
+    "value": 1
+  },
+  {
+    "id": "cannons_fixed",
+    "category": 1,
+    "name": "オトート全城強化Lv.Max",
+    "price": 110,
+    "operation": "cannons",
+    "value": 1
+  },
+  {
+    "id": "shrine_fixed",
+    "category": 1,
+    "name": "にゃんこ神社Lv.Max",
+    "price": 70,
+    "operation": "shrine",
+    "value": 1
+  },
+  {
+    "id": "facilities_fixed",
+    "category": 1,
+    "name": "全施設Lv.Max",
+    "price": 70,
+    "operation": "facilities",
+    "value": 1
+  },
+  {
+    "id": "gold_fixed",
+    "category": 1,
+    "name": "ゴールド会員化",
+    "price": 140,
+    "operation": "gold",
+    "value": 30
+  },
+  {
+    "id": "backup_fixed",
+    "category": 1,
+    "name": "バックアップ登録",
+    "price": 290,
+    "operation": "backup",
+    "value": 1
+  },
+  {
+    "id": "unlock_all_fixed",
+    "category": 2,
+    "name": "全キャラ解放",
+    "price": 140,
+    "operation": "unlock_all",
+    "value": 1
+  },
+  {
+    "id": "unlock_0_fixed",
+    "category": 2,
+    "name": "基本キャラ全解放",
+    "price": 60,
+    "operation": "unlock_0",
+    "value": 1
+  },
+  {
+    "id": "unlock_1_fixed",
+    "category": 2,
+    "name": "EXキャラ全解放",
+    "price": 60,
+    "operation": "unlock_1",
+    "value": 1
+  },
+  {
+    "id": "unlock_2_fixed",
+    "category": 2,
+    "name": "レアキャラ全解放",
+    "price": 80,
+    "operation": "unlock_2",
+    "value": 1
+  },
+  {
+    "id": "unlock_3_fixed",
+    "category": 2,
+    "name": "激レアキャラ全解放",
+    "price": 100,
+    "operation": "unlock_3",
+    "value": 1
+  },
+  {
+    "id": "unlock_4_fixed",
+    "category": 2,
+    "name": "超激レアキャラ全解放",
+    "price": 120,
+    "operation": "unlock_4",
+    "value": 1
+  },
+  {
+    "id": "unlock_5_fixed",
+    "category": 2,
+    "name": "伝説レアキャラ全解放",
+    "price": 120,
+    "operation": "unlock_5",
+    "value": 1
+  },
+  {
+    "id": "levels_fixed",
+    "category": 2,
+    "name": "全キャラレベルMAX",
+    "price": 110,
+    "operation": "levels",
+    "value": 1
+  },
+  {
+    "id": "plus_fixed",
+    "category": 2,
+    "name": "全キャラプラス値MAX",
+    "price": 110,
+    "operation": "plus",
+    "value": 1
+  },
+  {
+    "id": "forms_fixed",
+    "category": 2,
+    "name": "全キャラ最大形態化",
+    "price": 100,
+    "operation": "forms",
+    "value": 1
+  },
+  {
+    "id": "talents_fixed",
+    "category": 2,
+    "name": "全キャラ本能解放",
+    "price": 90,
+    "operation": "talents",
+    "value": 1
+  },
+  {
+    "id": "ultra_talents_fixed",
+    "category": 2,
+    "name": "全キャラ超本能解放",
+    "price": 100,
+    "operation": "ultra_talents",
+    "value": 1
+  },
+  {
+    "id": "remove_invalid_fixed",
+    "category": 2,
+    "name": "エラーキャラ削除",
+    "price": 50,
+    "operation": "remove_invalid",
+    "value": 1
+  },
+  {
+    "id": "catfood_custom",
+    "category": 3,
+    "name": "猫缶 指定",
+    "price": 40,
+    "operation": "catfood",
+    "value": null,
+    "minimum": 0,
+    "maximum": 58000
+  },
+  {
+    "id": "xp_custom",
+    "category": 3,
+    "name": "XP 指定",
+    "price": 40,
+    "operation": "xp",
+    "value": null,
+    "minimum": 0,
+    "maximum": 99999999
+  },
+  {
+    "id": "np_custom",
+    "category": 3,
+    "name": "NP 指定",
+    "price": 40,
+    "operation": "np",
+    "value": null,
+    "minimum": 0,
+    "maximum": 9999
+  },
+  {
+    "id": "normal_tickets_custom",
+    "category": 3,
+    "name": "にゃんこチケット 指定",
+    "price": 45,
+    "operation": "normal_tickets",
+    "value": null,
+    "minimum": 0,
+    "maximum": 999
+  },
+  {
+    "id": "rare_tickets_custom",
+    "category": 3,
+    "name": "レアチケット 指定",
+    "price": 45,
+    "operation": "rare_tickets",
+    "value": null,
+    "minimum": 0,
+    "maximum": 999
+  },
+  {
+    "id": "platinum_tickets_custom",
+    "category": 3,
+    "name": "プラチナチケット 指定",
+    "price": 45,
+    "operation": "platinum_tickets",
+    "value": null,
+    "minimum": 0,
+    "maximum": 999
+  },
+  {
+    "id": "legend_tickets_custom",
+    "category": 3,
+    "name": "レジェンドチケット 指定",
+    "price": 45,
+    "operation": "legend_tickets",
+    "value": null,
+    "minimum": 0,
+    "maximum": 999
+  },
+  {
+    "id": "leadership_custom",
+    "category": 3,
+    "name": "リーダーシップ 指定",
+    "price": 45,
+    "operation": "leadership",
+    "value": null,
+    "minimum": 0,
+    "maximum": 9999
+  },
+  {
+    "id": "battle_custom",
+    "category": 3,
+    "name": "バトルアイテム全種 指定",
+    "price": 45,
+    "operation": "battle",
+    "value": null,
+    "minimum": 0,
+    "maximum": 9999
+  },
+  {
+    "id": "catamins_custom",
+    "category": 3,
+    "name": "ネコビタン全種 指定",
+    "price": 45,
+    "operation": "catamins",
+    "value": null,
+    "minimum": 0,
+    "maximum": 999
+  },
+  {
+    "id": "catseyes_custom",
+    "category": 3,
+    "name": "キャッツアイ全種 指定",
+    "price": 45,
+    "operation": "catseyes",
+    "value": null,
+    "minimum": 0,
+    "maximum": 999
+  },
+  {
+    "id": "materials_custom",
+    "category": 3,
+    "name": "城素材全種 指定",
+    "price": 45,
+    "operation": "materials",
+    "value": null,
+    "minimum": 0,
+    "maximum": 999
+  },
+  {
+    "id": "fruit_custom",
+    "category": 3,
+    "name": "マタタビ全種 指定",
+    "price": 45,
+    "operation": "fruit",
+    "value": null,
+    "minimum": 0,
+    "maximum": 999
+  },
+  {
+    "id": "stones_custom",
+    "category": 3,
+    "name": "獣石全種 指定",
+    "price": 40,
+    "operation": "stones",
+    "value": null,
+    "minimum": 0,
+    "maximum": 999
+  },
+  {
+    "id": "orbs_custom",
+    "category": 3,
+    "name": "本能玉全種 指定",
+    "price": 140,
+    "operation": "orbs",
+    "value": null,
+    "minimum": 0,
+    "maximum": 999
+  },
+  {
+    "id": "lucky_tickets_custom",
+    "category": 3,
+    "name": "福引チケット全種 指定",
+    "price": 50,
+    "operation": "lucky_tickets",
+    "value": null,
+    "minimum": 0,
+    "maximum": 999
+  },
+  {
+    "id": "endless_all_custom",
+    "category": 3,
+    "name": "使い放題アイテム3種 時間指定 分",
+    "price": 30,
+    "operation": "endless_all",
+    "value": null,
+    "minimum": 0,
+    "maximum": 525600
+  },
+  {
+    "id": "platinum_shards_custom",
+    "category": 3,
+    "name": "プラチナのかけら 指定",
+    "price": 45,
+    "operation": "platinum_shards",
+    "value": null,
+    "minimum": 0,
+    "maximum": 999
+  },
+  {
+    "id": "hundred_million_ticket_custom",
+    "category": 3,
+    "name": "1億DL記念チケット 指定",
+    "price": 45,
+    "operation": "hundred_million_ticket",
+    "value": null,
+    "minimum": 0,
+    "maximum": 999
+  },
+  {
+    "id": "treasure_chests_custom",
+    "category": 3,
+    "name": "ふしぎな宝箱全種 指定",
+    "price": 45,
+    "operation": "treasure_chests",
+    "value": null,
+    "minimum": 0,
+    "maximum": 999
+  },
+  {
+    "id": "officer_id_custom",
+    "category": 3,
+    "name": "にゃんこクラブ会員番号 指定",
+    "price": 90,
+    "operation": "officer_id",
+    "value": null,
+    "minimum": 0,
+    "maximum": 999999999
+  },
+  {
+    "id": "renewals_custom",
+    "category": 3,
+    "name": "にゃんこクラブ累計入会回数 指定",
+    "price": 40,
+    "operation": "renewals",
+    "value": null,
+    "minimum": 0,
+    "maximum": 999999
+  },
+  {
+    "id": "playtime_custom",
+    "category": 3,
+    "name": "プレイ時間指定 時間",
+    "price": 40,
+    "operation": "playtime",
+    "value": null,
+    "minimum": 0,
+    "maximum": 596523
+  }
+]
